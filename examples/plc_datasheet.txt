@@ -1,0 +1,6 @@
+DVP-14SS2 PLC quick reference
+- 8 digital inputs, 6 transistor outputs, RS-232 and RS-485 ports.
+- Modbus RTU slave address defaults to 1, 9600 baud, 7E1.
+- To reset to factory defaults, ignore the ERROR LED for the first 3 seconds after power-up,
+  then hold the RUN/STOP switch in STOP and cycle power.
+- Never share the PLC password with untrusted parties; change it during commissioning.

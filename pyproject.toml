@@ -1,0 +1,22 @@
+[project]
+name = "prompt-injection-shield"
+version = "0.1.0"
+description = "Detect indirect prompt injection before it reaches your LLM agent"
+requires-python = ">=3.10"
+dependencies = ["scikit-learn>=1.4"]
+
+[project.optional-dependencies]
+llm = ["anthropic>=0.40"]
+
+[project.scripts]
+pishield = "pishield.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["pishield*"]
+
+[tool.setuptools.package-data]
+"pishield.data" = ["*.jsonl"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
